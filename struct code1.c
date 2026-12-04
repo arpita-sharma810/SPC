@@ -26,19 +26,19 @@ int main()
 {
     struct student parnika;
     
-    strcpy(parnika.name , "parnika kundu");
+    strcpy(parnika.name , "arpita sharma");
     parnika.rollno = 17;
     parnika.marks = 670;
     parnika.add.houseno = 1100;
     parnika.add.pincode = 136027;
     strcpy(parnika.add.streetno , "2");
     
-    printf("name %s\n", parnika.name);
-    printf("rollno %d\n", parnika.rollno);
-    printf("marks %d\n", parnika.marks);
-    printf("houseno %d\n", parnika.add.houseno);
-    printf("pincode %d\n", parnika.add.pincode);
-    printf("streetno %s\n", parnika.add.streetno);
+    printf("name %s\n", arpita.name);
+    printf("rollno %d\n", arpita.rollno);
+    printf("marks %d\n", arpita.marks);
+    printf("houseno %d\n", arpita.add.houseno);
+    printf("pincode %d\n", arpita.add.pincode);
+    printf("streetno %s\n", arpita.add.streetno);
     
     
     
