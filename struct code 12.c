@@ -29,7 +29,7 @@ int main() {
     employee e1;
     
     e1.employid = 1001;
-    strcpy(e1.name , "Parnika Kundu");
+    strcpy(e1.name , "Arpita sharma");
     e1.h.basic = 100000;
     e1.h.da = 200000;
     e1.h.hra = 50000;
